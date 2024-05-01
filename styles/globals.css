@@ -17,3 +17,9 @@ a {
   box-sizing: border-box;
   font-family: 'Poppins', sans-serif;
 }
+
+/*UNIVERSAL*/
+
+:root {
+  --min-width: 500px
+}

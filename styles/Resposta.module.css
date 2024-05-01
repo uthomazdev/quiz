@@ -3,7 +3,6 @@
     min-width: 500px;
     width: 80%;
     height: 100px;
-    margin: 8px;
     /* background-color: red; */
 }
 
@@ -26,6 +25,11 @@
     padding: 16px;
     color: #ffffff;
     background-color: #39305c;
+}
+
+.frente:hover {
+    opacity: 0.5;
+    cursor: pointer;
 }
 
 .verso > div {

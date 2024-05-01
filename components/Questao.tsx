@@ -2,17 +2,21 @@ import styles from '../styles/Questao.module.css'
 import QuestaoModel from '../model/questao'
 import Enunciado from './Enunciado'
 import Resposta from './Resposta'
+import Temporizador from './Temporizador'
+import Botao from './Botao'
 
 const letras = [
     { valor: 'A', cor: '#F2C866' },
-    { valor: 'B', cor: '#F266BA' },
+    { valor: 'B', cor: '#F26666' },
     { valor: 'C', cor: '#85D4F2' },
     { valor: 'D', cor: '#BCE596' },
 ]
 
 interface QuestaoProps {
     valor: QuestaoModel
+    tempoPraResponder?: number
     respostaFornecida: (indice: number) =>  void
+    tempoEsgotado: () =>  void
 }
 
 export default function Questao(props: QuestaoProps) {
@@ -36,7 +40,11 @@ export default function Questao(props: QuestaoProps) {
     return (
         <div className={styles.questao}>
             <Enunciado texto={questao.enunciado} />
-            {renderizarRespostas()}
+            <Temporizador duracao={props.tempoPraResponder ?? 10} 
+            tempoEsgotado={props.tempoEsgotado}/>
+            <div className={styles.questoes}>
+                {renderizarRespostas()}
+            </div>
         </div>
     )
 }

@@ -1,0 +1,102 @@
+.btn{
+    --btnH: 56px;
+    --paddingX: 24px;
+    --paddingY: 16px;
+    display: flex;
+    min-width: var(--min-width);
+    height: 100px;
+    margin-top: 2rem;
+    align-items: center;
+    background: 0 0;
+    border: 0;
+    border-radius: 1em;
+    box-sizing: border-box;
+    display: inline-flex;
+    font-size: 16px;
+    font-weight: 500;
+    gap: 16px;
+    height: var(--btnH);
+    justify-content: center;
+    line-height: calc(var(--btnH) - var(--paddingY) - 2px);
+    padding: var(--paddingY) var(--paddingX);
+    position: relative;
+    transition-delay: 0s;
+    transition-duration: .2s;
+    transition-property: background-color, color, border-color;
+    transition-timing-function: cubic-bezier(.38,.005,.215,1);
+    background-color: #FFF;
+    color: #000;
+    cursor: pointer;
+}
+
+@media (min-width: 768px){
+    .btn{
+        --btnH: 64px;
+        --paddingX: 32px;
+        border-radius: 1em;
+        font-size: 20px
+    }
+}
+
+.bg{
+    border-radius: inherit;
+    bottom: -1px;
+    left: -1px;
+    overflow: hidden;
+    position: absolute;
+    right: -1px;
+    top: -1px;
+    transform: translateZ(0)
+}
+
+.bg:before{
+    border-radius: 50%;
+    content: "";
+    height: calc(var(--btnH)*8);
+    left: 50%;
+    margin-left: calc(var(--btnH)*8/-2);
+    margin-top: calc(var(--btnH)*8/-2);
+    opacity: 0;
+    position: absolute;
+    top: 50%;
+    transform: scale(0);
+    transform-origin: center center;
+    transition: transform .8s cubic-bezier(.38,.005,.215,1),opacity .2s cubic-bezier(.38,.005,.215,1);
+    width: calc(var(--btnH)*8);
+    background-color: #5c4b96;
+}
+
+.text{
+    align-items: center;
+    display: flex;
+    gap: inherit;
+    justify-content: center;
+    position: relative;
+    z-index: 3
+}
+
+.svg {
+    height: auto;
+    width: 15px;
+}
+
+.path {
+    fill:  #0F0F0F
+}
+
+/* === HOVER === */
+
+.btn.hovered{
+    transition-duration: .4s;
+    color: #FFF;
+}
+
+.btn.hovered .bg:before{
+    opacity: 1;
+    transform: scale(1);
+    transition: transform .8s cubic-bezier(.38,.005,.215,1),opacity 0s cubic-bezier(.38,.005,.215,1)
+}
+
+.btn.hovered .path {
+    fill: #ffffff
+}

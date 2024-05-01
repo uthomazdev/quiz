@@ -33,6 +33,11 @@ export default class RespostaModel {
         return new RespostaModel(this.#valor, this.#certa, true)
     }
 
+    // const resp = new RespostaModel(...)
+    // resp.metodoDeInstancia()
+
+    // RespostaModel.metodoStatic()
+
     static criarUsandoObjeto(obj: RespostaModel): RespostaModel {
         return new RespostaModel(obj.valor, obj.certa, obj.revelada)
     }

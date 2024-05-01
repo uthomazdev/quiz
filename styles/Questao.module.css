@@ -1,5 +1,12 @@
 .questao {
     display: flex;
     flex-direction: column;
-    align-items: left;
+    align-items: center;
+    /* align-content: center; */
+}
+
+.questoes {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
 }
