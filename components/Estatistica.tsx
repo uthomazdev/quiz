@@ -11,8 +11,8 @@ export default function Estatistica(props: EstatisticaProps) {
     return (
         <div className={styles.estatistica}>
             <div className={styles.valor} style={{
-                backgroundColor: props.corFundo ?? '#FDD60F',
-                color: props.corFonte ?? '#333'
+                backgroundColor: props.corFundo,
+                color: props.corFonte ?? '#ffffff'
             }}>
                 {props.valor}
             </div>

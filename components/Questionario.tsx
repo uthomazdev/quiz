@@ -23,7 +23,7 @@ export default function Questionario(props: QuestionarioProps) {
             {props.questao ?
                 <Questao
                     valor={props.questao}
-                    tempoPraResponder={6}
+                    tempoPraResponder={15}
                     respostaFornecida={respostaFornecida}
                     tempoEsgotado={props.irProProximoPasso} />
                 : false
